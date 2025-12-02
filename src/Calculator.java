@@ -17,7 +17,7 @@ public class Calculator {
 
             //Проверка на выход
             if (input.equalsIgnoreCase("exit")) {
-                System.out.println("Выход ");
+                System.out.println("Выход");
                 break;
             }
 
