@@ -8,7 +8,7 @@ public class Calculator {
         Scanner scanner = new Scanner(System.in);
         System.out.println("Консольный калькулятор");
         System.out.println("Поддерживаемые операции: +, -, *, /, //, %, ^");
-        System.out.println("Для выхода введите 'exit'");
+        System.out.println("Для выхода введите  'exit'");
 
         //Главный цикл программы
         while (true) {
@@ -17,7 +17,7 @@ public class Calculator {
 
             //Проверка на выход
             if (input.equalsIgnoreCase("exit")) {
-                System.out.println("Выход");
+                System.out.println("Выход ");
                 break;
             }
 
